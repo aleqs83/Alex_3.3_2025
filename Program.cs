@@ -99,6 +99,8 @@ namespace Alex_3._3_2025
             biList.AddNum(4, 2);
             biList.AddNum(5, 1);
             biList.AddNum(6, 2);
+            biList.AddNum(7, 1);
+            biList.AddNum(8, 2);
             Console.WriteLine(biList.ToString());
 
         }
